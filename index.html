@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tailwind</title>
+    <!-- google fonts start -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google fonts end -->
+    <!-- link start -->
+    <link rel="stylesheet" href="src/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+    <!-- link end -->
+  </head>
+  <body class="font-pop">
+    <!-- header part start -->
+    <div class="py-7 bg-[#F9F9FC]">
+      <div class="max-w-myContainer mx-auto items-center">
+        <div class="flex justify-between">
+          <div class="">
+            <a href="#"
+              ><img
+                src="images/LOGO.png"
+                alt="logo"
+                class="hover:scale-110 transition duration-700 ease-in-out"
+            /></a>
+          </div>
+          <div class="">
+            <ul
+              class="flex gap-x-6 items-center font-normal text-[14px] text-black leading-[22px] tracking-[1.5px]"
+            >
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">HOME</a>
+              </li>
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">ABOUT US</a>
+              </li>
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">SERVICES</a>
+              </li>
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">WORKS</a>
+              </li>
+            </ul>
+          </div>
+          <div class="">
+            <a
+              href="#"
+              class="py-[15px] px-[25px] bg-mPrimary font-medium text-[14px] text-white tracking-[0.5px] rounded-[50px] hover:bg-transparent hover:text-mPrimary inline-block transition duration-800 ease-in-out hover:scale-110"
+              >HIRE ME <i class="fa-regular fa-envelope ml-[10px]"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- header part end -->
+
+    <!-- banner part start -->
+    <div class="bg-mBanner">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex justify-between">
+          <div class="">
+            <h4
+              class="font-medium text-[16px] text-mPrimary leading-[26px] tracking-[1.5px] pt-[119px]"
+            >
+              SAKIB AL HASAN
+            </h4>
+            <h1
+              class="font-bold text-[60px] text-[#333333] leading-[78px] py-[32px] w-[480px]"
+            >
+              Hello, my name’s Sakib. I’m MERN Stack Developer.
+            </h1>
+            <a
+              href="#"
+              class="py-[15px] px-[25px] bg-mPrimary font-medium text-[14px] text-white tracking-[0.5px] rounded-[50px] hover:bg-transparent hover:text-mPrimary inline-block mr-[23px] hover:scale-90 transition duration-700 ease-in-out"
+              ><i class="fa-regular fa-envelope mr-[10px]"></i>CONTACT ME</a
+            >
+            <a
+              href="#"
+              class="py-[15px] px-[25px] bg-mPrimary font-medium text-[14px] text-white tracking-[0.5px] rounded-[50px] hover:bg-transparent hover:text-mPrimary inline-block hover:scale-90 transition duration-700 ease-in-out"
+              ><i class="fa-solid fa-download mr-[10px]"></i>DOWNLOAD CV</a
+            >
+          </div>
+          <div class="">
+            <img
+              class="pt-[16px] pb-[44px hover:rotate-[360deg] hover:duration-2000"
+              src="images/Avatar.png"
+              alt="Avatar"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- banner part end -->
+
+    <!--counter section start -->
+    <div class="pt-[91px] pb-[79px]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex justify-around text-center">
+          <div class="item">
+            <h3
+              class="font-semibold text-[48px] leading-[56px] tracking-[0.5px]"
+            >
+              <span class="counter">100</span>+
+            </h3>
+            <h4
+              class="font-medium text-[16px] text-[#121212] leading-[24px] tracking-[0.5px]"
+            >
+              PROJECTS
+            </h4>
+          </div>
+          <div class="item">
+            <h3
+              class="font-semibold text-[48px] leading-[56px] tracking-[0.5px] counter"
+            >
+              24
+            </h3>
+            <h4
+              class="font-medium text-[16px] text-[#121212] leading-[24px] tracking-[0.5px]"
+            >
+              WINNING AWARD
+            </h4>
+          </div>
+          <div class="item">
+            <h3
+              class="font-semibold text-[48px] leading-[56px] tracking-[0.5px]"
+            >
+              <span class="counter">70</span>+
+            </h3>
+            <h4
+              class="font-medium text-[16px] text-[#121212] leading-[24px] tracking-[0.5px]"
+            >
+              HAPPY CLIENTS
+            </h4>
+          </div>
+          <div class="item">
+            <h3
+              class="font-semibold text-[48px] leading-[56px] tracking-[0.5px] counter"
+            >
+              10
+            </h3>
+            <h4
+              class="font-medium text-[16px] text-[#121212] leading-[24px] tracking-[0.5px]"
+            >
+              YEAR EXPERIENCE
+            </h4>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--counter section end -->
+
+    <!-- service part start -->
+    <div class="">
+      <div class="max-w-myContainer mx-auto">
+        <div class="text-center">
+          <h3
+            class="pt-[12px] pb-[13px] font-medium text-[16px] text-mPrimary leading-[26px] tracking-[1.5px]"
+          >
+            SERVICES
+          </h3>
+          <h2
+            class="font-semibold text-[44px] text-black leading-[56px] tracking-[0.5px]"
+          >
+            What I Do For My Customer.
+          </h2>
+          <p
+            class="mx-auto pb-[64px] font-normal text-[16px] text-[121212] leading-[32px] tracking-[0.5px] w-[600px]"
+          >
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vitae
+            blandit lectus. Praesent at hendrerit velit, at dictum nisl.
+          </p>
+        </div>
+        <div class="flex justify-between text-center">
+          <div
+            class="pt-[50px] pr-[52px] pb-[35px] pl-[34px] rounded-[24px] bg-[#F9F9FC] w-[32%] drop-shadow-mDropShadow hover:bg-[#ffffff] hover:scale-105 transition duration-700 ease-in-out"
+          >
+            <img src="images/Group 21.png" alt="Group 21" class="mx-auto" />
+            <h3
+              class="pt-[37px] pb-[9px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px]"
+            >
+              UI/UX Design
+            </h3>
+            <p
+              class="font-normal text-[16px] text-[#121212b3] leading-[32px] tracking-[0.5px] w-[307px]"
+            >
+              lorem ipsum dolor sit amet consectur adi pising leo
+            </p>
+          </div>
+          <div
+            class="pt-[50px] pr-[52px] pb-[35px] pl-[34px] rounded-[24px] bg-[#F9F9FC] w-[32%] drop-shadow-mDropShadow hover:bg-[#ffffff] transition duration-700 ease-in-out hover:scale-105"
+          >
+            <img src="images/Group 19.png" alt="Group 21" class="mx-auto" />
+            <h3
+              class="pt-[37px] pb-[9px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px]"
+            >
+              Product Design
+            </h3>
+            <p
+              class="font-normal text-[16px] text-[#121212b3] leading-[32px] tracking-[0.5px] w-[307px]"
+            >
+              lorem ipsum dolor sit amet consectur adi pising leo
+            </p>
+          </div>
+          <div
+            class="pt-[50px] pr-[52px] pb-[35px] pl-[34px] rounded-[24px] bg-[#F9F9FC] w-[32%] drop-shadow-mDropShadow hover:bg-[#ffffff] transition duration-700 ease-in-out hover:scale-105"
+          >
+            <img src="images/Group 27.png" alt="Group 21" class="mx-auto" />
+            <h3
+              class="pt-[37px] pb-[9px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px]"
+            >
+              Motion Graphics
+            </h3>
+            <p
+              class="font-normal text-[16px] text-[#121212b3] leading-[32px] tracking-[0.5px] w-[307px]"
+            >
+              lorem ipsum dolor sit amet consectur adi pising leo
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- service part end -->
+
+    <!-- about part start -->
+    <div class="pt-[140px] pb-[127px]">
+      <div
+        class="bg-[url('/images/bg.png')] bg-no-repeat bg-center bg-cover py-[120px]"
+      >
+        <div class="max-w-myContainer mx-auto">
+          <h3
+            class="font-medium text-[16px] text-mPrimary leading-[26px] tracking-[1.5px]"
+          >
+            GRAPHIC DESIGNER
+          </h3>
+          <h2
+            class="font-bold text-[60px] text-[#333333] leading-[78px] w-[482px] pt-[22px] pb-[16px]"
+          >
+            Graphic Designer With 10 Years Of Experience.
+          </h2>
+          <p
+            class="font-normal text-[16px] text-[#333333] leading-[32px] tracking-[0.5px] w-[584px]"
+          >
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vitae
+            blandit lectus. Praesent at hendrerit velit, at dictum nisl.
+          </p>
+          <a
+            href="#"
+            class="mt-[30px] py-[15px] px-[25px] bg-mPrimary font-medium text-[14px] text-white tracking-[0.5px] rounded-[50px] hover:bg-transparent hover:text-mPrimary inline-block mr-[23px] hover:scale-90 transition duration-700 ease-in-out"
+            ><i class="fa-regular fa-envelope mr-[10px]"></i>CONTACT ME</a
+          >
+        </div>
+      </div>
+    </div>
+    <!-- about part end -->
+    <!-- logo part start -->
+    <div class="pb-[113px]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex justify-between">
+          <img
+            src="images/logoipsum-logo-1.png"
+            alt="logoipsum-logo"
+            class="w-[22%] hover:scale-120 transition duration-700 ease-in-out"
+          />
+          <img
+            src="images/logoipsum-logo-3.png"
+            alt="logoipsum-logo"
+            class="w-[22%] hover:scale-120 transition duration-700 ease-in-out"
+          />
+          <img
+            src="images/logoipsum-logo-6.png"
+            alt="logoipsum-logo"
+            class="w-[22%] hover:scale-120 transition duration-700 ease-in-out"
+          />
+          <img
+            src="images/logoipsum-logo-7.png"
+            alt="logoipsum-logo"
+            class="w-[22%] hover:scale-120 transition duration-700 ease-in-out"
+          />
+        </div>
+      </div>
+    </div>
+    <!-- logo part end -->
+
+    <!-- portfolio section start -->
+    <div class="mb-[132px]">
+      <div class="max-w-myContainer mx-auto">
+        <h3
+          class="font-medium text-[16px] text-mPrimary leading-[26px] tracking-[1.5px]"
+        >
+          PORTFOLIO
+        </h3>
+        <div class="flex justify-between">
+          <h2
+            class="font-semibold text-[44px] text-black leading-[56px] tracking-[0.5px]"
+          >
+            Selected Works.
+          </h2>
+          <p
+            class="font-normal text-[16px] text-[#121212b3] leading-[32px] tracking-[0.5px] w-[557px] pb-[60px]"
+          >
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vitae
+            blandit lectus. Praesent at hendrerit velit, at dictum nisl.
+          </p>
+        </div>
+        <div class="flex justify-between mt-[45px]">
+          <div
+            class="w-[48%] group hover:scale-110 transition duration-700 ease-in-out"
+          >
+            <div
+              class="py-[195px] bg-teal-200 rounded-t-[15px] group-hover:bg-orange-400 transition duration-700 ease-in-out"
+            ></div>
+            <div
+              class="bg-[#F9F9FC] rounded-b-[10px] group-hover:bg-black transition duration-700 ease-in-out"
+            >
+              <h3
+                class="ml-[47px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px] pt-[33px] pb-[8px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                Creativa - Elementor Template Kit
+              </h3>
+              <h4
+                class="ml-[47px] font-medium text-[16px] text-[#00000080] leading-[24px] tracking-[0.5px] pb-[46px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                UI/UX Design
+              </h4>
+            </div>
+          </div>
+          <div
+            class="w-[48%] group hover:scale-110 transition duration-700 ease-in-out"
+          >
+            <div
+              class="py-[195px] bg-teal-200 rounded-t-[15px] group-hover:bg-orange-400 transition duration-700 ease-in-out"
+            ></div>
+            <div
+              class="bg-[#F9F9FC] rounded-b-[10px] group-hover:bg-black transition duration-700 ease-in-out"
+            >
+              <h3
+                class="ml-[47px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px] pt-[33px] pb-[8px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                Nusapp - Elementor Template Kit
+              </h3>
+              <h4
+                class="ml-[47px] font-medium text-[16px] text-[#00000080] leading-[24px] tracking-[0.5px] pb-[46px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                UI/UX Design
+              </h4>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-between mt-[45px]">
+          <div
+            class="w-[48%] group hover:scale-110 transition duration-700 ease-in-out"
+          >
+            <div
+              class="py-[195px] bg-teal-200 rounded-t-[15px] group-hover:bg-orange-400 transition duration-700 ease-in-out"
+            ></div>
+            <div
+              class="bg-[#F9F9FC] rounded-b-[10px] group-hover:bg-black transition duration-700 ease-in-out"
+            >
+              <h3
+                class="ml-[47px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px] pt-[33px] pb-[8px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                Webina - Elementor Template Kit
+              </h3>
+              <h4
+                class="ml-[47px] font-medium text-[16px] text-[#00000080] leading-[24px] tracking-[0.5px] pb-[46px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                UI/UX Design
+              </h4>
+            </div>
+          </div>
+          <div
+            class="w-[48%] group hover:scale-110 transition duration-700 ease-in-out"
+          >
+            <div
+              class="py-[195px] bg-teal-200 rounded-t-[15px] group-hover:bg-orange-400 transition duration-700 ease-in-out"
+            ></div>
+            <div
+              class="bg-[#F9F9FC] rounded-b-[10px] group-hover:bg-black transition duration-700 ease-in-out"
+            >
+              <h3
+                class="ml-[47px] font-medium text-[20px] text-black leading-[32px] tracking-[0.5px] pt-[33px] pb-[8px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                Marketin - Elementor Template Kit
+              </h3>
+              <h4
+                class="ml-[47px] font-medium text-[16px] text-[#00000080] leading-[24px] tracking-[0.5px] pb-[46px] group-hover:text-white transition duration-700 ease-in-out"
+              >
+                UI/UX Design
+              </h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- portfolio section end -->
+    <!-- testimony part start -->
+    <div class="pt-[147px] pb-[157px] bg-mBanner">
+      <div class="max-w-myContainer mx-auto text-center">
+        <h3
+          class="font-medium text-[16px] text-mPrimary leading-[26px] tracking-[1.5px]"
+        >
+          TESTIMONY
+        </h3>
+        <h2
+          class="font-semibold text-[44px] text-black leading-[56px] tracking-[0.5px] py-[12.5px]"
+        >
+          What Our Clients Say.
+        </h2>
+        <p
+          class="font-normal text-[16px] text-[#121212b3] leading-[32px] tracking-[0.5px] w-[600px] mx-auto mb-[17px]"
+        >
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras vitae
+          blandit lectus. Praesent at hendrerit velit, at dictum nisl.
+        </p>
+      </div>
+    </div>
+    <!-- testimony part end -->
+
+    <!-- testimony footer part start -->
+    <div class="py-[100px] -mt-[220px]">
+      <div class="max-w-myContainer mx-auto">
+        <div class="flex justify-between">
+          <div
+            class="drop-shadow-mDropShadow2 rounded-[24px] w-[48%] bg-white group hover:scale-105 transition duration-700 ease-in-out hover:bg-[#4335A7]"
+          >
+            <div class="">
+              <div class="pl-[41px] pr-[58px]">
+                <img src="images/Rating.png" alt="Rating" class="pt-[44px]" />
+                <p
+                  class="font-medium text-[18px] text-black leading-[26px] tracking-[1.5px] w-[484px] pt-[32px] pb-[27px] group-hover:text-white transition duration-700 ease-in-out"
+                >
+                  Nulla nunc orci, suscipit vitae rutrum vitae, sagittis eget
+                  dui. Vestibulum nisl lorem, porta at mollis varius, tincidunt
+                  in lectus. Nam pulvinar auctor sem ac dictum. Ut sed felis
+                  urna.
+                </p>
+                <div class="flex justify-between pb-[53px]">
+                  <div class="flex">
+                    <div
+                      class="h-[64px] w-[64px] bg-mPrimary rounded-full group-hover:bg-transparent group-hover:border-4 group-hover:border-[#FF007B] group-hover:border-dashed group-hover:rotate-[360deg] transition duration-700 ease-in-out"
+                    ></div>
+                    <div class="pl-[17px]">
+                      <h3
+                        class="font-medium text-[18px] text-black leading-[32px] tracking-[0.5px] group-hover:translate-x-[100px] transition duration-1000 ease-in-out group-hover:text-[#FCC737]"
+                      >
+                        David Gueta
+                      </h3>
+                      <h4
+                        class="font-normal text-[16px] text-[#00000080] leading-[24px] tracking-[0.5px] group-hover:translate-x-[100px] transition duration-1000 ease-in-out group-hover:text-[#FCC737]"
+                      >
+                        UI/UX Designer
+                      </h4>
+                    </div>
+                  </div>
+                  <div class="text-mPrimary text-[40px]">
+                    <a href="#"
+                      ><i
+                        class="fa-regular fa-message group-hover:text-green-500 group-hover:scale-130 transition duration-700 ease-in-out"
+                      ></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="drop-shadow-mDropShadow2 rounded-[24px] w-[48%] bg-white group hover:scale-105 transition duration-700 ease-in-out hover:bg-[#4335A7]"
+          >
+            <div class="">
+              <div class="pl-[41px] pr-[58px]">
+                <img src="images/Rating.png" alt="Rating" class="pt-[44px]" />
+                <p
+                  class="font-medium text-[18px] text-black leading-[26px] tracking-[1.5px] w-[484px] pt-[32px] pb-[27px] group-hover:text-white transition duration-700 ease-in-out"
+                >
+                  Nulla nunc orci, suscipit vitae rutrum vitae, sagittis eget
+                  dui. Vestibulum nisl lorem, porta at mollis varius, tincidunt
+                  in lectus. Nam pulvinar auctor sem ac dictum. Ut sed felis
+                  urna.
+                </p>
+                <div class="flex justify-between pb-[53px]">
+                  <div class="flex">
+                    <div
+                      class="h-[64px] w-[64px] bg-mPrimary rounded-full group-hover:bg-transparent group-hover:border-4 group-hover:border-[#FF007B] group-hover:border-dashed group-hover:rotate-[360deg] transition duration-700 ease-in-out"
+                    ></div>
+                    <div class="pl-[17px]">
+                      <h3
+                        class="font-medium text-[18px] text-black leading-[32px] tracking-[0.5px] group-hover:translate-x-[100px] transition duration-1000 ease-in-out group-hover:text-[#FCC737]"
+                      >
+                        David Gueta
+                      </h3>
+                      <h4
+                        class="font-normal text-[16px] text-[#00000080] leading-[24px] tracking-[0.5px] group-hover:translate-x-[100px] transition duration-1000 ease-in-out group-hover:text-[#FCC737]"
+                      >
+                        UI/UX Designer
+                      </h4>
+                    </div>
+                  </div>
+                  <div class="text-mPrimary text-[40px]">
+                    <a href="#"
+                      ><i
+                        class="fa-regular fa-message group-hover:text-green-500 group-hover:scale-130 transition duration-700 ease-in-out"
+                      ></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- testimony footer part end -->
+    <!-- contact part start -->
+    <div class="pt-[32px]">
+      <div
+        class="max-w-myContainer mx-auto text-center bg-[url('/images/section-bg.png')] bg-cover bg-center bg-no-repeat rounded-[24px] pt-[112px] pb-[126px]"
+      >
+        <h2
+          class="font-semibold text-[50px] text-[#333333] leading-[72px] tracking-[0.5px] w-[628px] mx-auto"
+        >
+          Interested Working With me? Let's connect!
+        </h2>
+        <a
+          href="#"
+          class="py-[15px] px-[25px] bg-mPrimary font-medium text-[14px] text-white tracking-[0.5px] rounded-[50px] hover:bg-transparent hover:text-mPrimary hover:duration-700 inline-block mr-[23px] mt-[19px] hover:scale-90"
+          ><i class="fa-regular fa-envelope mr-[10px]"></i>CONTACT ME</a
+        >
+      </div>
+    </div>
+    <!-- contact part end -->
+    <!-- footer part start -->
+    <div class="pt-[132px] pb-[100px]">
+      <div
+        class="max-w-myContainer mx-auto pt-[112px] pb-[44px] bg-[#333333] rounded-[24px]"
+      >
+        <div class="flex justify-around">
+          <div class="">
+            <a href="#"
+              ><img
+                src="images/footer logo.png"
+                alt="footer logo"
+                class="hover:scale-110 transition duration-700 ease-in-out"
+            /></a>
+            <p
+              class="font-normal text-[16px] text-white leading-[32px] tracking-[0.5px] pt-[22px] pb-[68px] w-[369px]"
+            >
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras
+              vitae blandit lectus. Praesent at hendrerit.
+            </p>
+          </div>
+          <div
+            class="font-normal text-[16px] text-white tracking-[0.5px] gap-y-4"
+          >
+            <a
+              href="#"
+              class="flex gap-4 items-center group hover:text-mPrimary transition duration-700 ease-in-out"
+              ><i
+                class="fa-regular fa-envelope group-hover:scale-150 hover:text-white transition duration-700 ease-in-out"
+              ></i
+              >inquiry@portostar.com</a
+            >
+            <a
+              href="#"
+              class="flex gap-4 pt-[15px] items-center group hover:text-mPrimary transition duration-700 ease-in-out"
+              ><i
+                class="fa-solid fa-phone group-hover:scale-150 hover:text-white transition duration-700 ease-in-out"
+              ></i
+              >(001) 1231 3435</a
+            >
+            <div
+              class="pt-[30px] gap-[30px] flex font-normal text-[30px] text-white leading-[22px] tracking-[1.5px]"
+            >
+              <a
+                href="#"
+                class="hover:scale-130 transition duration-700 ease-in-out hover:text-mPrimary"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a
+                href="#"
+                class="hover:scale-130 transition duration-700 ease-in-out hover:text-mPrimary"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="#"
+                class="hover:scale-130 transition duration-700 ease-in-out hover:text-mPrimary"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="#"
+                class="hover:scale-130 transition duration-700 ease-in-out hover:text-mPrimary"
+                ><i class="fa-solid fa-basketball"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="h-[1px] w-[1000px] bg-[#ffffff20] mx-auto"></div>
+        <div class="flex justify-around pt-[48px] pb-[44px]">
+          <div class="">
+            <ul
+              class="flex gap-x-6 font-normal text-[14px] text-white leading-[22px] tracking-[1.5px]"
+            >
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">HOME</a>
+              </li>
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">ABOUT US</a>
+              </li>
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">SERVICES</a>
+              </li>
+              <li
+                class="hover:text-mPrimary transition duration-700 ease-in-out"
+              >
+                <a href="#">WORKS</a>
+              </li>
+            </ul>
+          </div>
+          <div
+            class="font-normal text-[16px] text-white tracking-[0.5px] hover:text-mPrimary transition duration-700 ease-in-out"
+          >
+            <a href="#">© All Right Reserved</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- footer part end -->
+
+    <!-- script link start -->
+    <script src="js/jquery-1.12.4.min.js"></script>
+    <script src="js/waypoints.min.js"></script>
+    <script src="js/jquery.counterup.min.js"></script>
+    <script src="js/script.js"></script>
+    <!-- script link end -->
+  </body>
+</html>

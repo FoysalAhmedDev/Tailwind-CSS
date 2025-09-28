@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme {
+  /* container */
+  --spacing-myContainer: 1208px;
+  /* font family */
+  --font-pop: "Poppins", sans-serif;
+  /* color start */
+  --color-mPrimary: #5e3bee;
+  --color-mBanner: #f9f9fc;
+  --color-mPrimary-2: #c4c4c4;
+  /* colour end */
+  /* drop shadow start */
+  --drop-shadow-mDropShadow: 37px 37px 80px rgba(0, 0, 0, 0.1);
+  --drop-shadow-mDropShadow2: 27px 37px 80px rgba(0, 0, 0, 0.1);
+  --color-regal-blue: #243c5a;
+}
